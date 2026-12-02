@@ -175,7 +175,7 @@ h1 {
 }
 
 .section-header { margin-bottom: 1rem; }
-.stats-status { color: var(--muted); }
+.stats-snapshot { color: var(--muted); }
 .stats-summary { grid-column: 1 / -1; }
 
 .stats-grid img {
